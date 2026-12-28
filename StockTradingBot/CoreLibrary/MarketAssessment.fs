@@ -72,22 +72,22 @@ module MarketAssessment =
                     (isPersonal >> not)   // filter out personal finance stories
                 ]
             NewsFeed.create
-                "CNBC Top News"
-                "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
-                [
-                    NewsItemFilter.hasSummary
-                    NewsItemFilter.isRecent utcNow
-                ]
-            NewsFeed.create
-                "CNBC Finance"
-                "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
-                [
-                    NewsItemFilter.hasSummary
-                    NewsItemFilter.isRecent utcNow
-                ]
-            NewsFeed.create
                 "Yahoo S&P 500"
                 "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US"   // ^GSPC = S&P 500
+                [
+                    NewsItemFilter.hasSummary
+                    NewsItemFilter.isRecent utcNow
+                ]
+            NewsFeed.create
+                "Wall Street Journal Markets"
+                "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+                [
+                    NewsItemFilter.hasSummary
+                    NewsItemFilter.isRecent utcNow
+                ]
+            NewsFeed.create
+                "New York Times Business"
+                "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
                 [
                     NewsItemFilter.hasSummary
                     NewsItemFilter.isRecent utcNow
