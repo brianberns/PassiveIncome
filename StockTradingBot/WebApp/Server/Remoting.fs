@@ -83,7 +83,7 @@ module Api =
             ConfigurationBuilder()
                 .SetBasePath(dir)                               // web part's own directory
                 .AddUserSecrets(typeof<RunContext>.Assembly)    // local development
-                .AddJsonFile("secrets.json", optional = true)   // hosted deployment (e.g. Everleap)
+                .AddJsonFile("secrets.json", optional = true)   // hosted deployment
                 .Build()
 
         /// Decision-making agent.
